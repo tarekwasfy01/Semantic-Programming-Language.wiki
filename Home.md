@@ -47,11 +47,7 @@
 <p align="center">
   <a href="https://snapcraft.io/semantic-programming-language">
     <img height="48" alt="Get it from the Snap Store" src="https://snapcraft.io/en/dark/install.svg">
-  </a>
-
-  
-
-  <a href="https://get.microsoft.com/installer/download/9n1kb1kxxtmn?referrer=appbadge">
+     <a href="https://get.microsoft.com/installer/download/9n1kb1kxxtmn?referrer=appbadge">
     <img height="48" alt="Get it from Microsoft" src="https://get.microsoft.com/images/en-us%20dark.svg">
   </a>
 </p>
