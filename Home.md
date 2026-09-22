@@ -9,6 +9,12 @@
 <h1 align="center">Semantic Programming Language</h1>
 
 <p align="center">
+  <a href="https://www.semantic-programming-language.com/">
+    Official Website
+  </a>
+</p>
+
+<p align="center">
   <strong>A programming language for AI, machines, automation, and intelligent software.</strong>
 </p>
 
@@ -54,7 +60,7 @@ The language focuses on explicit structure, meaning, modularity, and machine-rea
 
 Semantic can be used for AI systems, automation, code generation, machine-to-machine workflows, and general software development.
 
-[**[Learn more about Semantic →](https://chatgpt.com/c/language/overview.md)**](./language/overview.md)
+<a href="./language/overview.md"><strong>Read more →</strong></a>
 
 ---
 
@@ -62,23 +68,21 @@ Semantic can be used for AI systems, automation, code generation, machine-to-mac
 
 Install Semantic, configure your editor, write your first Semantic program, and compile it using the available toolchain.
 
-[**[Getting Started →](https://chatgpt.com/c/getting-started.md)**](./getting-started.md)
+<a href="./getting-started.md"><strong>Get started →</strong></a>
 
 ---
 
 ## Compiler & Toolchain
 
-Semantic is developed around several compilation paths.
-
-The toolchain includes:
+Semantic is developed around several compilation paths:
 
 **Mini MSPLC** · **LLVM compilation** · **Code Transpiler CLI**
 
-LLVM provides a path toward native machine code, while the Code Transpiler CLI integrates Semantic with existing programming ecosystems.
+LLVM provides a path toward native machine code, while the Code Transpiler CLI connects Semantic with existing programming ecosystems.
 
 Mini MSPLC is part of the compiler bootstrap and development process.
 
-[**[Compiler & Toolchain →](https://chatgpt.com/c/compiler/index.md)**](./compiler/index.md)
+<a href="./compiler/index.md"><strong>Read more →</strong></a>
 
 ---
 
@@ -88,7 +92,7 @@ A long-term goal of Semantic is a **self-hosted compiler** — Semantic compilin
 
 The compiler architecture is being developed step by step toward a toolchain where more compiler components can themselves be implemented in Semantic.
 
-[**[Self-Hosting & Bootstrapping →](https://chatgpt.com/c/compiler/self-hosting.md)**](./compiler/self-hosting.md)
+<a href="./compiler/self-hosting.md"><strong>Read more →</strong></a>
 
 ---
 
@@ -98,7 +102,7 @@ Semantic supports modular software development.
 
 Modules provide clear boundaries for reusable functionality and help both developers and machines understand the structure of larger Semantic programs.
 
-[**[Modules →](https://chatgpt.com/c/language/modules.md)**](./language/modules.md)
+<a href="./language/modules.md"><strong>Read more →</strong></a>
 
 ---
 
@@ -112,7 +116,7 @@ Programs should not only be readable by developers, but also structured enough t
 Humans  ←→  Semantic  ←→  AI  ←→  Compilers  ←→  Machines
 ```
 
-[**[Semantic for AI & Machines →](https://chatgpt.com/c/concepts/ai-and-machines.md)**](./concepts/ai-and-machines.md)
+<a href="./concepts/ai-and-machines.md"><strong>Read more →</strong></a>
 
 ---
 
@@ -122,11 +126,15 @@ The **Code Transpiler CLI** provides source-to-source compilation and integratio
 
 **Latest release: v2.0.7**
 
-[**[Download v2.0.7](https://github.com/tarekwasfy01/Code-Transpiler/releases/tag/v2.0.7)**](https://github.com/tarekwasfy01/Code-Transpiler/releases/tag/v2.0.7) ·
-[**[Source Code ↗](https://github.com/tarekwasfy01/Code-Transpiler)**](https://github.com/tarekwasfy01/Code-Transpiler) ·
-[**[Go Package ↗](https://pkg.go.dev/github.com/tarekwasfy01/Code-Transpiler/v2)**](https://pkg.go.dev/github.com/tarekwasfy01/Code-Transpiler/v2)
+<p>
+  <a href="https://github.com/tarekwasfy01/Code-Transpiler/releases/tag/v2.0.7">Download</a>
+  ·
+  <a href="https://github.com/tarekwasfy01/Code-Transpiler">Source Code</a>
+  ·
+  <a href="https://pkg.go.dev/github.com/tarekwasfy01/Code-Transpiler/v2">Go Package</a>
+</p>
 
-[**[Code Transpiler Documentation →](https://chatgpt.com/c/compiler/code-transpiler.md)**](./compiler/code-transpiler.md)
+<a href="./compiler/code-transpiler.md"><strong>Read more →</strong></a>
 
 ---
 
@@ -134,31 +142,35 @@ The **Code Transpiler CLI** provides source-to-source compilation and integratio
 
 Semantic integrates with popular development environments.
 
-[[Visual Studio Code ↗](https://marketplace.visualstudio.com/items?itemName=semanticprogramminglanguage.semantic-programming-language)](https://marketplace.visualstudio.com/items?itemName=semanticprogramminglanguage.semantic-programming-language) ·
-[[Visual Studio ↗](https://marketplace.visualstudio.com/items?itemName=semanticprogramminglanguage.SemanticProgrammingLanguage)](https://marketplace.visualstudio.com/items?itemName=semanticprogramminglanguage.SemanticProgrammingLanguage) ·
-[[JetBrains ↗](https://plugins.jetbrains.com/plugin/34329-semantic-syntax)](https://plugins.jetbrains.com/plugin/34329-semantic-syntax) ·
-[[Open VSX ↗](https://open-vsx.org/extension/semanticprogramminglanguage/semantic-programming-language)](https://open-vsx.org/extension/semanticprogramminglanguage/semantic-programming-language)
+<p>
+  <a href="https://marketplace.visualstudio.com/items?itemName=semanticprogramminglanguage.semantic-programming-language">Visual Studio Code</a>
+  ·
+  <a href="https://marketplace.visualstudio.com/items?itemName=semanticprogramminglanguage.SemanticProgrammingLanguage">Visual Studio</a>
+  ·
+  <a href="https://plugins.jetbrains.com/plugin/34329-semantic-syntax">JetBrains</a>
+  ·
+  <a href="https://open-vsx.org/extension/semanticprogramminglanguage/semantic-programming-language">Open VSX</a>
+</p>
 
-[**[Editor & IDE Setup →](https://chatgpt.com/c/tooling/editors.md)**](./tooling/editors.md)
+<a href="./tooling/editors.md"><strong>Read more →</strong></a>
 
 ---
 
 ## Explore the Documentation
 
-**[[Getting Started →](https://chatgpt.com/c/getting-started.md)](./getting-started.md)**
-Install Semantic and compile your first program.
-
-**[[Language Guide →](https://chatgpt.com/c/language/overview.md)](./language/overview.md)**
-Learn the language, syntax, concepts, and modules.
-
-**[[Compiler & Toolchain →](https://chatgpt.com/c/compiler/index.md)](./compiler/index.md)**
-Learn about Mini MSPLC, LLVM, the Code Transpiler CLI, and compiler architecture.
-
-**[[AI & Machines →](https://chatgpt.com/c/concepts/ai-and-machines.md)](./concepts/ai-and-machines.md)**
-Learn why Semantic is designed for machine-readable and AI-generated software.
-
-**[[Self-Hosting →](https://chatgpt.com/c/compiler/self-hosting.md)](./compiler/self-hosting.md)**
-Follow the path toward Semantic compiling Semantic.
+<p>
+  <a href="./getting-started.md">Getting Started</a>
+  ·
+  <a href="./language/overview.md">Language Guide</a>
+  ·
+  <a href="./concepts/ai-and-machines.md">AI & Machines</a>
+  ·
+  <a href="./compiler/index.md">Compiler</a>
+  ·
+  <a href="./compiler/self-hosting.md">Self-Hosting</a>
+  ·
+  <a href="./language/modules.md">Modules</a>
+</p>
 
 ---
 
